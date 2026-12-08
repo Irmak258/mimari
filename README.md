@@ -150,5 +150,3 @@ sequenceDiagram
 | Ad Soyad | Öğrenci No | GitHub |
 |----------|-----------|--------|
 | ... | ... | https://github.com/... |
-
-# mimari
